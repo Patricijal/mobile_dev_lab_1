@@ -1,0 +1,119 @@
+<resources>
+<string name="app_name">lab_1</string>
+<!-- TODO: Remove or change this placeholder text -->
+<string name="hello_blank_fragment">Hello blank fragment</string>
+<string name="ilgas_tekstas">
+        <b> Lorem Ipsum</b>
+        \n
+        <u>Lorem ipsum dolor sit amet</u>, <i>consectetur adipiscing elit</i>,
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+        ex ea commodo consequat.
+        \n
+    <b> Lorem Ipsum</b>
+        \n
+        <u>Lorem ipsum dolor sit amet</u>, <i>consectetur adipiscing elit</i>,
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+        ex ea commodo consequat.
+        \n
+        <b> Lorem Ipsum</b>
+        \n
+        <u>Lorem ipsum dolor sit amet</u>, <i>consectetur adipiscing elit</i>,
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+        ex ea commodo consequat.
+        \n
+        <b> Lorem Ipsum</b>
+        \n
+        <u>Lorem ipsum dolor sit amet</u>, <i>consectetur adipiscing elit</i>,
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+        ex ea commodo consequat.
+        \n
+        <b> Lorem Ipsum</b>
+        \n
+        <u>Lorem ipsum dolor sit amet</u>, <i>consectetur adipiscing elit</i>,
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+        ex ea commodo consequat.
+        \n
+        <b> Lorem Ipsum</b>
+        \n
+        <u>Lorem ipsum dolor sit amet</u>, <i>consectetur adipiscing elit</i>,
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+        ex ea commodo consequat.
+    </string>
+
+<!--  =====================================================================================   -->
+<string name="mokslo_metai">2026 rudens semestras</string>
+<!--  =====================================================================================   -->
+<string name="savaites_diena_pirmadienis">Pirmadienio tvarkaraštis</string>
+<string name="Pirmadienis">
+<b>SAVAITĖS DIENA: PIRMADIENIS                      </b>\n
+                                                       \n\n
+<b>Paskaita:       3</b>                               \n
+Grupė(s):       ITfu-24/2                               \n
+Laikas:         12:10-13:45                             \n
+Savaitė:        0                                       \n
+Pogrupis:                                               \n
+Dalykas:        Informacinės technologijos (FMISB23100) \n
+Auditorija:     P3(TRIII) 202                           \n
+Tipas:          Pratybos
+    </string>
+
+<!--  =====================================================================================   -->
+
+<string name="savaites_diena_antradienis">Antradienio tvarkaraštis</string>
+<string name="Antradienis">
+<b>SAVAITĖS DIENA: ANTRADIENIS                      </b>\n
+                                                       \n\n
+<b>Paskaita:       2</b>                               \n
+Grupė(s):       BIfu-24, AMfu-24, BIfu-24, TIfu-24, FIfus-24    \n
+Laikas:         10:20-11:55                             \n
+Savaitė:        0                                       \n
+Pogrupis:                                               \n
+Dalykas:        Informacinės technologijos (FMISB16101) \n
+Auditorija:     S2(SRA-I) A01                           \n
+Tipas:          Paskaitos
+\n\n
+
+<b>Paskaita:       3</b>                               \n
+Grupė(s):       ITfu-24/1                               \n
+Laikas:         12:10-13:45                             \n
+Savaitė:        0                                       \n
+Pogrupis:                                               \n
+Dalykas:        Informacinės technologijos (FMISB23100) \n
+Auditorija:     S2(SRA-I) A02                           \n
+Tipas:          Paskaitos
+\n\n
+
+<b>Paskaita:       4</b>                               \n
+Grupė(s):       FIfus-24                                \n
+Laikas:         14:30-16:05                             \n
+Savaitė:        2                                       \n
+Pogrupis:                                               \n
+Dalykas:        Informacinės technologijos (FMISB16101) \n
+Auditorija:     S3(SRK-I) 713                           \n
+Tipas:          Laboratoriniai darbai
+                                                       \n\n
+<b>Paskaita:       5</b>                               \n
+Grupė(s):       FIfus-24                                \n
+Laikas:         16:20-17:55                             \n
+Savaitė:        2                                       \n
+Pogrupis:                                               \n
+Dalykas:        Informacinės technologijos (FMISB16101) \n
+Auditorija:     S3(SRK-I) 713                           \n
+Tipas:          Laboratoriniai darbai
+    </string>
+
+<!--  =====================================================================================   -->
+
+</resources>
